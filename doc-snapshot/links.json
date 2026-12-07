@@ -1,0 +1,301 @@
+{
+ "root": "strands",
+ "savedAt": "2026-12-07",
+ "pages": {
+  "/strands/frontend-tools": [
+   "/strands/generative-ui",
+   "/strands/human-in-the-loop",
+   "/strands/inspector"
+  ],
+  "/strands/quickstart": [
+   "/strands/deploy/agentcore",
+   "/strands/frontend-tools",
+   "/strands/generative-ui/tool-rendering",
+   "/strands/inspector",
+   "/strands/intelligence/quickstart"
+  ],
+  "/strands/webmcp": [
+   "/strands/frontend-tools"
+  ],
+  "/strands/telemetry": [],
+  "/strands/build-with-agents": [],
+  "/strands/multi-agent/subagents": [
+   "/strands/shared-state",
+   "/strands/shared-state/streaming"
+  ],
+  "/strands/community-frameworks": [],
+  "/strands/prebuilt-components/chat-controls": [
+   "/strands/intelligence/capture-interactions"
+  ],
+  "/strands/multimodal-attachments": [],
+  "/strands/prebuilt-components/sidebar": [
+   "/strands/custom-look-and-feel/slots",
+   "/strands/migrate/v2",
+   "/strands/prebuilt-components/chat",
+   "/strands/prebuilt-components/chat-controls",
+   "/strands/prebuilt-components/copilot-threads-drawer",
+   "/strands/prebuilt-components/popup"
+  ],
+  "/strands/prebuilt-components/popup": [
+   "/strands/custom-look-and-feel/slots",
+   "/strands/migrate/v2",
+   "/strands/prebuilt-components/chat",
+   "/strands/prebuilt-components/chat-controls",
+   "/strands/prebuilt-components/sidebar"
+  ],
+  "/strands/prebuilt-components/chat": [
+   "/strands/custom-look-and-feel/css",
+   "/strands/custom-look-and-feel/headless-ui",
+   "/strands/custom-look-and-feel/slots",
+   "/strands/headless-threads",
+   "/strands/migrate/v2",
+   "/strands/prebuilt-components/copilot-threads-drawer",
+   "/strands/prebuilt-components/popup",
+   "/strands/prebuilt-components/sidebar"
+  ],
+  "/strands/custom-look-and-feel/css": [
+   "/strands/custom-look-and-feel/headless-ui",
+   "/strands/custom-look-and-feel/slots"
+  ],
+  "/strands/headless-threads": [
+   "/strands/intelligence/quickstart",
+   "/strands/intelligence/self-hosting",
+   "/strands/intelligence/threads-explained",
+   "/strands/prebuilt-components/copilot-threads-drawer",
+   "/strands/threads-import",
+   "/strands/threads-lifecycle"
+  ],
+  "/strands/custom-look-and-feel/slots": [
+   "/strands/custom-look-and-feel/markdown",
+   "/strands/generative-ui/tool-rendering"
+  ],
+  "/strands/prebuilt-components/copilot-threads-drawer": [
+   "/strands/AG-UI-Streams",
+   "/strands/headless-threads",
+   "/strands/prebuilt-components/chat",
+   "/strands/threads-lifecycle"
+  ],
+  "/strands/voice": [
+   "/strands/multimodal-attachments"
+  ],
+  "/strands/generative-ui/reasoning": [
+   "/strands/custom-look-and-feel/reasoning-messages"
+  ],
+  "/strands/custom-look-and-feel/headless-ui": [
+   "/strands/custom-look-and-feel/slots",
+   "/strands/programmatic-control"
+  ],
+  "/strands/generative-ui/tool-rendering": [],
+  "/strands/custom-look-and-feel/markdown": [
+   "/strands/custom-look-and-feel/slots",
+   "/strands/generative-ui/tool-rendering"
+  ],
+  "/strands/custom-look-and-feel/reasoning-messages": [],
+  "/strands/generative-ui/tool-based": [
+   "/strands/custom-look-and-feel/headless-ui",
+   "/strands/generative-ui/tool-rendering",
+   "/strands/human-in-the-loop"
+  ],
+  "/strands/generative-ui/components": [
+   "/strands/generative-ui/components/catalogs",
+   "/strands/generative-ui/components/from-a2ui",
+   "/strands/generative-ui/components/markdown-mode",
+   "/strands/generative-ui/components/standard-catalog",
+   "/strands/generative-ui/components/state-and-actions",
+   "/strands/generative-ui/components/surfaces",
+   "/strands/generative-ui/components/theming",
+   "/strands/generative-ui/components/transports",
+   "/strands/inspector"
+  ],
+  "/strands/generative-ui/components/standard-catalog": [
+   "/strands/generative-ui/components/catalogs",
+   "/strands/generative-ui/components/standard-catalog/audio-player",
+   "/strands/generative-ui/components/standard-catalog/badge",
+   "/strands/generative-ui/components/standard-catalog/blockquote",
+   "/strands/generative-ui/components/standard-catalog/bold",
+   "/strands/generative-ui/components/standard-catalog/box",
+   "/strands/generative-ui/components/standard-catalog/button",
+   "/strands/generative-ui/components/standard-catalog/caption",
+   "/strands/generative-ui/components/standard-catalog/card",
+   "/strands/generative-ui/components/standard-catalog/carousel",
+   "/strands/generative-ui/components/standard-catalog/chart",
+   "/strands/generative-ui/components/standard-catalog/check-box",
+   "/strands/generative-ui/components/standard-catalog/choice-picker",
+   "/strands/generative-ui/components/standard-catalog/citation",
+   "/strands/generative-ui/components/standard-catalog/code",
+   "/strands/generative-ui/components/standard-catalog/column",
+   "/strands/generative-ui/components/standard-catalog/date-time-input",
+   "/strands/generative-ui/components/standard-catalog/divider",
+   "/strands/generative-ui/components/standard-catalog/entity-card",
+   "/strands/generative-ui/components/standard-catalog/favicon",
+   "/strands/generative-ui/components/standard-catalog/flashcard-flip",
+   "/strands/generative-ui/components/standard-catalog/flow",
+   "/strands/generative-ui/components/standard-catalog/follow-up",
+   "/strands/generative-ui/components/standard-catalog/form",
+   "/strands/generative-ui/components/standard-catalog/grid",
+   "/strands/generative-ui/components/standard-catalog/html-view",
+   "/strands/generative-ui/components/standard-catalog/icon",
+   "/strands/generative-ui/components/standard-catalog/image",
+   "/strands/generative-ui/components/standard-catalog/image-grid",
+   "/strands/generative-ui/components/standard-catalog/italic",
+   "/strands/generative-ui/components/standard-catalog/label",
+   "/strands/generative-ui/components/standard-catalog/link",
+   "/strands/generative-ui/components/standard-catalog/link-card",
+   "/strands/generative-ui/components/standard-catalog/list",
+   "/strands/generative-ui/components/standard-catalog/map",
+   "/strands/generative-ui/components/standard-catalog/markdown",
+   "/strands/generative-ui/components/standard-catalog/math",
+   "/strands/generative-ui/components/standard-catalog/modal",
+   "/strands/generative-ui/components/standard-catalog/popover",
+   "/strands/generative-ui/components/standard-catalog/pressable",
+   "/strands/generative-ui/components/standard-catalog/pulse-indicator",
+   "/strands/generative-ui/components/standard-catalog/radio",
+   "/strands/generative-ui/components/standard-catalog/radio-group",
+   "/strands/generative-ui/components/standard-catalog/row",
+   "/strands/generative-ui/components/standard-catalog/segmented-control",
+   "/strands/generative-ui/components/standard-catalog/select",
+   "/strands/generative-ui/components/standard-catalog/shimmer-text",
+   "/strands/generative-ui/components/standard-catalog/slider",
+   "/strands/generative-ui/components/standard-catalog/spacer",
+   "/strands/generative-ui/components/standard-catalog/strikethrough",
+   "/strands/generative-ui/components/standard-catalog/svg",
+   "/strands/generative-ui/components/standard-catalog/table",
+   "/strands/generative-ui/components/standard-catalog/tabs",
+   "/strands/generative-ui/components/standard-catalog/text",
+   "/strands/generative-ui/components/standard-catalog/text-area",
+   "/strands/generative-ui/components/standard-catalog/text-field",
+   "/strands/generative-ui/components/standard-catalog/title",
+   "/strands/generative-ui/components/standard-catalog/tooltip",
+   "/strands/generative-ui/components/standard-catalog/underline",
+   "/strands/generative-ui/components/standard-catalog/video",
+   "/strands/generative-ui/components/theming"
+  ],
+  "/strands/generative-ui/components/theming": [],
+  "/strands/generative-ui/components/transports": [
+   "/strands/generative-ui/components/markdown-mode",
+   "/strands/generative-ui/components/standard-catalog"
+  ],
+  "/strands/generative-ui/components/state-and-actions": [
+   "/strands/generative-ui/components/catalogs"
+  ],
+  "/strands/generative-ui/components/catalogs": [
+   "/strands/generative-ui/components",
+   "/strands/generative-ui/components/standard-catalog",
+   "/strands/generative-ui/components/state-and-actions"
+  ],
+  "/strands/generative-ui/components/surfaces": [
+   "/strands/generative-ui/components",
+   "/strands/generative-ui/components/catalogs"
+  ],
+  "/strands/generative-ui/components/markdown-mode": [
+   "/strands/generative-ui/components/state-and-actions",
+   "/strands/generative-ui/components/surfaces",
+   "/strands/generative-ui/components/transports"
+  ],
+  "/strands/generative-ui/hashbrown": [
+   "/strands/generative-ui/json-render"
+  ],
+  "/strands/generative-ui/a2ui": [
+   "/strands/generative-ui/a2ui/dynamic-schema",
+   "/strands/generative-ui/a2ui/fixed-schema",
+   "/strands/generative-ui/a2ui/styling",
+   "/strands/generative-ui/components"
+  ],
+  "/strands/generative-ui/json-render": [
+   "/strands/generative-ui/hashbrown"
+  ],
+  "/strands/generative-ui/a2ui/dynamic-schema": [
+   "/strands/generative-ui/a2ui/fixed-schema"
+  ],
+  "/strands/generative-ui/components/from-a2ui": [
+   "/strands/generative-ui/components/catalogs",
+   "/strands/generative-ui/components/markdown-mode",
+   "/strands/generative-ui/components/standard-catalog",
+   "/strands/generative-ui/components/state-and-actions",
+   "/strands/generative-ui/components/surfaces"
+  ],
+  "/strands/shared-state": [
+   "/strands/inspector",
+   "/strands/programmatic-control",
+   "/strands/shared-state/agent-readonly",
+   "/strands/shared-state/rendering-in-app",
+   "/strands/shared-state/streaming"
+  ],
+  "/strands/generative-ui/open-generative-ui": [
+   "/strands/frontend-tools"
+  ],
+  "/strands/generative-ui/mcp-apps": [
+   "/strands/intelligence/quickstart"
+  ],
+  "/strands/shared-state/rendering-in-app": [
+   "/strands/shared-state",
+   "/strands/shared-state/agent-readonly",
+   "/strands/shared-state/streaming"
+  ],
+  "/strands/generative-ui/a2ui/fixed-schema": [
+   "/strands/generative-ui/a2ui/advanced",
+   "/strands/generative-ui/a2ui/dynamic-schema"
+  ],
+  "/strands/shared-state/agent-readonly": [
+   "/strands/inspector",
+   "/strands/shared-state",
+   "/strands/shared-state/streaming"
+  ],
+  "/strands/threads-import": [
+   "/strands/generative-ui/a2ui",
+   "/strands/headless-threads",
+   "/strands/intelligence/quickstart",
+   "/strands/intelligence/threads-explained",
+   "/strands/prebuilt-components/copilot-threads-drawer",
+   "/strands/quickstart"
+  ],
+  "/strands/human-in-the-loop/useInterrupt": [
+   "/strands/human-in-the-loop",
+   "/strands/human-in-the-loop/headless"
+  ],
+  "/strands/human-in-the-loop/governed-actions": [
+   "/strands/frontend-tools",
+   "/strands/human-in-the-loop",
+   "/strands/human-in-the-loop/useInterrupt"
+  ],
+  "/strands/human-in-the-loop/headless": [
+   "/strands/human-in-the-loop",
+   "/strands/human-in-the-loop/useInterrupt"
+  ],
+  "/strands/inspector": [
+   "/strands/AG-UI-Streams",
+   "/strands/agent-config",
+   "/strands/agentic-protocols/ag-ui",
+   "/strands/backend/copilot-runtime",
+   "/strands/backend/runtime-endpoints",
+   "/strands/frontend-tools",
+   "/strands/generative-ui/components",
+   "/strands/headless-threads",
+   "/strands/intelligence/overview",
+   "/strands/intelligence/quickstart",
+   "/strands/learning",
+   "/strands/quickstart",
+   "/strands/shared-state",
+   "/strands/shared-state/agent-readonly",
+   "/strands/troubleshooting/debug-mode",
+   "/strands/troubleshooting/error-debugging",
+   "/strands/vs-code-extension"
+  ],
+  "/strands/human-in-the-loop": [
+   "/strands/human-in-the-loop/headless",
+   "/strands/human-in-the-loop/useInterrupt",
+   "/strands/inspector"
+  ],
+  "/strands/vs-code-extension": [
+   "/strands/troubleshooting/event-inspector",
+   "/strands/troubleshooting/hook-explorer"
+  ],
+  "/strands/programmatic-control": [
+   "/strands/headless",
+   "/strands/human-in-the-loop"
+  ],
+  "/strands/agent-config": [
+   "/strands/shared-state"
+  ]
+ }
+}
