@@ -225,3 +225,23 @@ Never 3000 / 8000 (QA-RULES §4). A new repo takes a free block and is added to 
 |  | 8261 | quickstart agent (backend/main.py) |
 |  | 8262 | showcase agent server (backend/showcase: Code-tab agents; frontend AGENT_URL) |
 |  | 8263 | page agents from the guide pages' own snippets (backend/pages) |
+| copilotkit-strands-agents-py-angular (`strands-agents-py/angular`) | 4270 | frontend (ng serve) |
+|  | 4271 | ng serve for frontend-headless/ (Headless UI page only) |
+|  | 8270 | Copilot Runtime (frontend/server.ts), /threads mount |
+|  | 8271 | Strands agent server (backend/agent_server.py, FastAPI), one AG-UI endpoint per agent |
+| copilotkit-strands-agents-py-vue (`strands-agents-py/vue`) | 5280 | frontend (Vite) |
+|  | 8280 | runtime (my-copilot-app/server.strands.ts, one runtime per path prefix) |
+|  | 8281 | Strands agent server (backend/agent_server.py, FastAPI), one AG-UI endpoint per agent |
+|  | 8285 | the Vue quickstart's own server.ts (quickstart route only) |
+| copilotkit-llamaindex-angular (`llamaindex/angular`) | 4400 | frontend (ng serve; doc: 4200) |
+|  | 4401 | ng serve for frontend-headless/ (Headless UI page only) |
+|  | 8640 | Copilot Runtime (frontend/server.ts; doc: 8200), /threads mount |
+|  | 8641 | LlamaIndex agent server (backend/agent_server.py; doc: 8000): /default (quickstart main.py), /state-io, /subagents |
+| copilotkit-llamaindex-react (`llamaindex/react`) | 3400 | frontend (Next.js; Copilot Runtime at /api/copilotkit) |
+|  | 8650 | quickstart agent (backend/main.py; doc: 8000) |
+|  | 8651 | showcase agent server (backend/showcase: Code-tab agents; frontend AGENT_URL) |
+|  | 8652 | page agents from the guide pages' own snippets (backend/pages: /frontend-tools, /state-io, /shared-state, /tool-rendering) |
+| copilotkit-llamaindex-vue (`llamaindex/vue`) | 5660 | frontend (Vite; doc: 5173) |
+|  | 8660 | runtime (my-copilot-app/server.llamaindex.ts; doc: 8200), one runtime per path prefix |
+|  | 8661 | LlamaIndex agent server (backend/agent_server.py; doc: 8000): /default (quickstart main.py), /tool-rendering, /hitl, /state-io, /shared-state, /subagents, each `/run` |
+|  | 8665 | the Vue quickstart's own server.ts (quickstart route only; doc: 8200) |
