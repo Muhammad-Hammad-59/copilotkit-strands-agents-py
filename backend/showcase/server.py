@@ -1,4 +1,4 @@
-# ADDED: the showcase agent server behind the doc pages' Code tabs (port 8262).
+# ADDED: the showcase agent server behind the doc pages' Code tabs (port 8741).
 # agents/ is showcase/integrations/strands/src/agents and tools/ is showcase/shared/python/tools
 # (CopilotKit repo, main), copied verbatim: the doc's `src/agents/*.py` snippets are excerpts of them.
 # No doc page shows how they are served; the mounts below are the ones the showcase's own
@@ -41,4 +41,4 @@ app.add_middleware(HealthMiddleware)
 if __name__ == "__main__":
     import uvicorn
 
-    uvicorn.run("server:app", host="0.0.0.0", port=int(os.getenv("PORT", "8262")))
+    uvicorn.run("server:app", host="0.0.0.0", port=int(os.getenv("PORT", "8741")))

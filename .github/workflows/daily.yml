@@ -362,7 +362,7 @@ jobs:
           set -euo pipefail
           mkdir -p logs
           nohup bash start-all.sh > logs/start-all.log 2>&1 &
-          for hp in 8261/ping 8262/health 8263/ping 3260/; do
+          for hp in 8740/ping 8741/health 8742/ping 3430/; do
             port=${hp%%/*}; path=/${hp#*/}
             ok=
             tries=120; case "$port" in 8???) tries=48 ;; esac   # a dead backend costs 4 min, not 10
@@ -519,7 +519,7 @@ jobs:
           set -euo pipefail
           mkdir -p logs
           nohup bash start-all.sh > logs/start-all.log 2>&1 &
-          for hp in 8261/ping 8262/health 8263/ping 3260/; do
+          for hp in 8740/ping 8741/health 8742/ping 3430/; do
             port=${hp%%/*}; path=/${hp#*/}
             ok=
             tries=120; case "$port" in 8???) tries=48 ;; esac   # a dead backend costs 4 min, not 10
@@ -690,7 +690,7 @@ jobs:
           set -euo pipefail
           mkdir -p logs
           nohup bash start-all.sh > logs/start-all.log 2>&1 &
-          for hp in 8261/ping 8262/health 8263/ping 3260/; do
+          for hp in 8740/ping 8741/health 8742/ping 3430/; do
             port=${hp%%/*}; path=/${hp#*/}
             ok=
             tries=120; case "$port" in 8???) tries=48 ;; esac   # a dead backend costs 4 min, not 10

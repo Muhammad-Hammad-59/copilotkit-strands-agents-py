@@ -28,5 +28,5 @@ app = create_strands_app(agui_agent, "/")
 if __name__ == "__main__":
     import uvicorn
 
-    uvicorn.run("main:app", host="0.0.0.0", port=8261, reload=True)  # CHANGED: harness port 8261 (doc: port=8000, no override given)
+    uvicorn.run("main:app", host="0.0.0.0", port=8740, reload=True)  # CHANGED: harness port 8740 (doc: port=8000, no override given)
 

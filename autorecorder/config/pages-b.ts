@@ -1,6 +1,6 @@
 /**
  * Group B pages (generative UI) of docs.copilotkit.ai/strands.
- * Agents: backend/showcase (8262) and backend/pages (8263), registered in frontend/harness/agents.ts
+ * Agents: backend/showcase (8741) and backend/pages (8742), registered in frontend/harness/agents.ts
  * or reached by the Code-tab routes through AGENT_URL.
  */
 export const PAGES_B = [

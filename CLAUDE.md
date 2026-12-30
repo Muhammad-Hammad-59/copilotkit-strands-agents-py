@@ -19,16 +19,16 @@ Every clip is watched by a person before it is uploaded. Never review, score or 
 ## This harness
 
 - Ports (never 3000 / 8000):
-  - **3260**: frontend (Next.js; Copilot Runtime at /api/copilotkit)
-  - **8261**: quickstart agent (backend/main.py)
-  - **8262**: showcase agent server (backend/showcase: Code-tab agents; frontend AGENT_URL)
-  - **8263**: page agents from the guide pages' own snippets (backend/pages)
+  - **3430**: frontend (Next.js; Copilot Runtime at /api/copilotkit)
+  - **8740**: quickstart agent (backend/main.py)
+  - **8741**: showcase agent server (backend/showcase: Code-tab agents; frontend AGENT_URL)
+  - **8742**: page agents from the guide pages' own snippets (backend/pages)
 - Keys: `OPENAI_API_KEY`, `CPK_INTELLIGENCE_API_KEY`. Names in `.env.example`; values in gitignored env files locally and GitHub secrets in CI. Never print or commit them.
 - Built from the openai-agents-python/react reference; the frontend's Strands routes follow the strands-typescript/react harness. The doc pages carry Python/TypeScript tabs: only the Python tab is implemented.
 - The agent backend is Python (`strands-agents[OpenAI]` + `ag-ui-strands`, FastAPI), started with `uv run`; the doc's port 8000 is overridden in `main.py`.
 - `backend/showcase/` is the CopilotKit showcase's `integrations/strands/src/agents` + `shared/python/tools`, copied verbatim (the Code tabs' source).
 - `npm run dev` never type-checks: TS errors are build-only findings.
-- Env: backend/.env OPENAI_API_KEY; frontend/.env.local AGENT_URL=http://localhost:8262, CPK_INTELLIGENCE_API_KEY, OPENAI_TRANSCRIPTION_API_KEY.
+- Env: backend/.env OPENAI_API_KEY; frontend/.env.local AGENT_URL=http://localhost:8741, CPK_INTELLIGENCE_API_KEY, OPENAI_TRANSCRIPTION_API_KEY.
 - Start everything: `bash start-all.sh`. Recorder: `autorecorder/` (`npm run record -- --pages=<id>`, `doctor`); `autorecorder/core/` is generated, never edited here.
 - `assignment.json` is the single record per page: status, findings, and for a working page its clip.
 

@@ -90,13 +90,13 @@ export const PROJECT: ProjectConfig = {
 
   docBaseUrl: 'https://docs.copilotkit.ai/strands',
 
-  frontendUrl: process.env.FRONTEND_URL || 'http://localhost:3260',
-  backendUrl: process.env.BACKEND_URL || 'http://localhost:8261',
+  frontendUrl: process.env.FRONTEND_URL || 'http://localhost:3430',
+  backendUrl: process.env.BACKEND_URL || 'http://localhost:8740',
   // createStrandsApp serves GET /ping ({"status":"healthy"}).
   backendHealthPath: '/ping',
 
-  frontendStartCmd: './start-all.sh   (frontend: cd frontend && npm run dev, port 3260)',
-  backendStartCmd: './start-all.sh   (agent: cd backend && uv run --env-file .env main.py, port 8261)',
+  frontendStartCmd: './start-all.sh   (frontend: cd frontend && npm run dev, port 3430)',
+  backendStartCmd: './start-all.sh   (agent: cd backend && uv run --env-file .env main.py, port 8740)',
 
   demoSuffix: '',
 

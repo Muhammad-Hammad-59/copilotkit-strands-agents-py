@@ -2,13 +2,13 @@
 // The Code tab's own runtime (src/app/api/copilotkit/route.ts) registers these names on the shared
 // showcase backend (`${AGENT_URL}/`, dedicated paths for interrupt and reasoning); the same mapping
 // is applied here. AGENT_URL is the Code-tab routes' own override (frontend/.env.local: the
-// showcase server on 8262; the doc's default 8000 is never used).
+// showcase server on 8741; the doc's default 8000 is never used).
 import { HttpAgent } from "@ag-ui/client";
 
-const AGENT_URL = process.env.AGENT_URL || "http://localhost:8262"; // CHANGED: harness default (doc: http://localhost:8000)
+const AGENT_URL = process.env.AGENT_URL || "http://localhost:8741"; // CHANGED: harness default (doc: http://localhost:8000)
 const showcase = (path = "/") => new HttpAgent({ url: `${AGENT_URL}${path}` });
-const PAGES = "http://localhost:8263"; // ADDED: agents the guide pages' prose gives (backend/pages)
-const QUICKSTART = "http://localhost:8261"; // ADDED: the quickstart agent, for pages that show no agent at all
+const PAGES = "http://localhost:8742"; // ADDED: agents the guide pages' prose gives (backend/pages)
+const QUICKSTART = "http://localhost:8740"; // ADDED: the quickstart agent, for pages that show no agent at all
 
 export const harnessAgents: Record<string, HttpAgent> = {
   agentic_chat: showcase(), // prebuilt-components/chat

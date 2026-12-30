@@ -1,4 +1,4 @@
-# ADDED: serves the agent the guide pages' own prose gives (port 8263). No page shows how it is served;
+# ADDED: serves the agent the guide pages' own prose gives (port 8742). No page shows how it is served;
 # it is mounted the way the quickstart serves its agent (create_strands_app).
 from ag_ui_strands import create_strands_app
 from fastapi import FastAPI

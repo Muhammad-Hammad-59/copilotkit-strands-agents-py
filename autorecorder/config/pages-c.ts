@@ -1,6 +1,6 @@
 /**
  * Group C pages (shared state, HITL, WebMCP, sub-agents) of docs.copilotkit.ai/strands.
- * Agents: backend/showcase (8262), registered in frontend/harness/agents.ts.
+ * Agents: backend/showcase (8741), registered in frontend/harness/agents.ts.
  */
 export const PAGES_C = [
   {

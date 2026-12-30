@@ -1,7 +1,7 @@
 /**
  * Group A pages (prebuilt components, look and feel, threads, frontend tools, ...) of
  * https://docs.copilotkit.ai/strands. Spread into PAGES in pages.config.ts.
- * Backends: backend/showcase (Code-tab agents, 8262), backend/pages (prose agents, 8263); agent names: frontend/harness/agents.ts.
+ * Backends: backend/showcase (Code-tab agents, 8741), backend/pages (prose agents, 8742); agent names: frontend/harness/agents.ts.
  */
 export const PAGES_A = [
   {

@@ -5,8 +5,8 @@ QA harness for https://docs.copilotkit.ai/strands (Python tab only). Every reach
 ## Layout
 
 ```
-backend/        Strands agents over AG-UI (Python, FastAPI, uv): main.py 8261 (quickstart), showcase/ 8262 (Code-tab agents), pages/ 8263 (prose-snippet agents)
-frontend/       Next.js app (3260), one route per doc page; Copilot Runtime at /api/copilotkit*
+backend/        Strands agents over AG-UI (Python, FastAPI, uv): main.py 8740 (quickstart), showcase/ 8741 (Code-tab agents), pages/ 8742 (prose-snippet agents)
+frontend/       Next.js app (3430), one route per doc page; Copilot Runtime at /api/copilotkit*
 autorecorder/   clip recorder (config/pages*.ts, actions/); films only ✅ pages
 doc-snapshot/   docs snapshot used by the drift check
 assignment.json per-page status, findings and clip links
@@ -17,6 +17,6 @@ start-all.sh    starts every server on the harness ports (never 3000 / 8000)
 
 ## Run
 
-1. `backend/.env`: `OPENAI_API_KEY=...`; `frontend/.env.local`: `AGENT_URL=http://localhost:8262` (+ `CPK_INTELLIGENCE_API_KEY`, `OPENAI_TRANSCRIPTION_API_KEY`; see `.env.example`).
+1. `backend/.env`: `OPENAI_API_KEY=...`; `frontend/.env.local`: `AGENT_URL=http://localhost:8741` (+ `CPK_INTELLIGENCE_API_KEY`, `OPENAI_TRANSCRIPTION_API_KEY`; see `.env.example`).
 2. `cd backend && uv sync`, `cd frontend && npm install`, then `bash start-all.sh`.
-3. Open http://localhost:3260 (quickstart) or http://localhost:3260/<route>.
+3. Open http://localhost:3430 (quickstart) or http://localhost:3430/<route>.
